@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Curaduría | Museo de autorretrato</title>
+    <meta
+      name="description"
+      content="Portal curatorial para una experiencia WebGL de autorretratos en un museo batial."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css?v=series-clean" />
+  </head>
+  <body>
+    <canvas class="grid-shader" data-grid-shader aria-hidden="true"></canvas>
+
+    <header class="site-header" data-site-header>
+      <nav class="main-nav" aria-label="Secciones curatoriales">
+        <button class="nav-link is-active" type="button" data-panel="experiencia">Experiencia</button>
+        <button class="nav-link" type="button" data-panel="info">Info</button>
+        <button class="nav-link" type="button" data-panel="obras">Obras</button>
+        <button class="nav-link" type="button" data-panel="creditos">Créditos</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="panel hero-panel is-active" id="experiencia" data-panel-view="experiencia">
+        <div class="experience-shell">
+          <div class="experience-copy">
+            <p class="eyebrow">Museo virtual</p>
+            <h1>Autorretratos entre superficie, sombra y memoria vegetal.</h1>
+          </div>
+
+          <div class="viewer" data-viewer>
+            <div class="model-viewer" data-model-viewer aria-label="Visor interactivo del museo 3D">
+              <canvas class="model-canvas" data-model-canvas></canvas>
+              <div class="model-toolbar">
+                <button class="model-reset-button" type="button" data-reset-model aria-label="Reiniciar vista">
+                  ⟲
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel content-panel" id="info" data-panel-view="info">
+        <div class="section-heading wide">
+          <p class="eyebrow">Autorretrato info curatorial</p>
+          <h2>figuración_es</h2>
+        </div>
+        <div class="curatorial-examples">
+          <div class="example-row">
+            <figure class="painting-placeholder artwork-preview">
+              <img src="./assets/obras/13-garcia-torres.jpg" alt="Obra de García Torres" loading="lazy" />
+            </figure>
+            <div class="example-copy">
+              <h3><span>Autorretrato metaléptico</span></h3>
+              <p>
+                Este texto funciona como placeholder curatorial. El título definitivo, la ficha
+                completa y el contenido final estarán más adelante.
+              </p>
+              <p>
+                Por ahora, el bloque señala el eje del proyecto: un autorretrato que se mira desde
+                la imagen, el montaje y la posibilidad de entrar en su propia representación.
+              </p>
+            </div>
+          </div>
+
+          <div class="example-row is-reversed">
+            <figure class="painting-placeholder artwork-preview alt">
+              <img src="./assets/obras/06-alberto-del-valle.jpg" alt="Obra de Alberto del Valle" loading="lazy" />
+            </figure>
+            <div class="example-copy">
+              <h3><span>Contenido próximamente</span></h3>
+              <p>
+                Este card queda reservado para la información curatorial final. El contenido
+                definitivo se integrará más adelante.
+              </p>
+              <p>
+                Próximamente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel content-panel" id="obras" data-panel-view="obras">
+        <div class="section-heading wide">
+          <p class="eyebrow">Catálogo</p>
+          <h2>Obras y series</h2>
+        </div>
+        <div class="artwork-grid" aria-label="Lista de obras" data-artwork-grid></div>
+      </section>
+
+      <section class="panel content-panel" id="autores" data-panel-view="autores">
+        <div class="section-heading wide">
+          <p class="eyebrow">Participantes</p>
+          <h2>13 autores</h2>
+        </div>
+        <div class="author-list" aria-label="Lista de autores">
+          <div>Autor 01 <span>1 obra</span></div>
+          <div>Autor 02 <span>1 obra</span></div>
+          <div>Autor 03 <span>1 obra</span></div>
+          <div>Autor 04 <span>1 obra</span></div>
+          <div>Autor 05 <span>2 obras seriadas</span></div>
+          <div>Autor 06 <span>1 obra</span></div>
+          <div>Autor 07 <span>1 obra</span></div>
+          <div>Autor 08 <span>2 obras seriadas</span></div>
+          <div>Autor 09 <span>1 obra</span></div>
+          <div>Autor 10 <span>1 obra</span></div>
+          <div>Autor 11 <span>1 obra</span></div>
+          <div>Autor 12 <span>2 obras seriadas</span></div>
+          <div>Autor 13 <span>1 obra</span></div>
+        </div>
+      </section>
+
+      <section class="panel content-panel" id="recorrido" data-panel-view="recorrido">
+        <div class="content-grid">
+          <div class="section-heading">
+            <p class="eyebrow">Recorrido</p>
+            <h2>Una lectura por estaciones.</h2>
+          </div>
+          <ol class="route-list">
+            <li><strong>Entrada:</strong> orientación del espacio y primer contacto con la penumbra.</li>
+            <li><strong>Núcleo:</strong> obras individuales como encuentros frontales.</li>
+            <li><strong>Series:</strong> variaciones de una misma identidad en secuencia.</li>
+            <li><strong>Salida:</strong> retorno a la superficie curatorial y créditos.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="panel content-panel" id="creditos" data-panel-view="creditos">
+        <div class="section-heading wide">
+          <p class="eyebrow">Créditos</p>
+          <h2>Participantes</h2>
+        </div>
+
+        <div class="team-list">
+          <article class="team-member">
+            <div>
+              <h3>Alfredo Zárate Flores</h3>
+              <p>Director de la curaduría.</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <div>
+              <h3>Paulina Noemí Martínez Chavarría</h3>
+              <p>Parte del equipo editorial.</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <div>
+              <h3>Fernando Daniel Martínez Cortés</h3>
+              <p>Parte del equipo editorial.</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <div>
+              <h3>Clara Aguilera Sánchez</h3>
+              <p>Parte del equipo editorial.</p>
+            </div>
+          </article>
+
+          <article class="team-member">
+            <div>
+              <h3>María José Muñoz Ramírez</h3>
+              <p>Parte del equipo editorial.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <script type="module" src="./app.js?v=obras-clean-series"></script>
+  </body>
+</html>
